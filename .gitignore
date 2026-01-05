@@ -1,0 +1,57 @@
+# =========================
+# Unity generated folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# =========================
+# Asset Store cache
+# =========================
+[Aa]ssets/AssetStoreTools*
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.svd
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# =========================
+# Unity crash logs
+# =========================
+sysinfo.txt
+
+# =========================
+# Build outputs
+# =========================
+*.exe
+*.app
+*.apk
+*.aab
+*.unitypackage
+*.ipa
+
+# =========================
+# Logs
+# =========================
+*.log
+
