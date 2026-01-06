@@ -35,5 +35,5 @@ This project was completed as the final for the course CSC 4530: Game Programmin
 Learn more [here](https://sites.google.com/elon.edu/thememories/home).
 
 ## Team Members
-- [Mallory Mease](https://www.linkedin.com/in/adeline-diem-119062215/) - Level 1
+- [Mallory Mease](https://www.linkedin.com/in/mallory-mease28/) - Level 1
 - [Jeremiah Timberlake](https://www.linkedin.com/in/jeremiahtimberlake/) - Level 2
